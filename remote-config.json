@@ -1,0 +1,5 @@
+{
+  "master": "https://bubbly-renewal-production-6e9672b4.up.railway.app",
+  "update_repo": "venomxtreme-cs/FreshStrike1.6",
+  "notes": "FreshStrike bootstrap config. Edit 'master' to move every installed client to a new master host (no APK update). Clients read this file on every launch and cache the last known good value."
+}
